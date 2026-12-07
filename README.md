@@ -52,3 +52,9 @@ python src/predict.py    # demo prediction
 
 ## Disclaimer
 Educational project only, not for medical use.
+
+## Author
+**vamsimeenan**  
+NIT Andhra Pradesh  
+Email: vamsimeenanravuri@gmail.com  
+GitHub: https://github.com/vamsimeenan
